@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "disabled",
+    "device": "cuda",
+    "seconds": 0.06710149999707937,
+    "step_ms": 1.1183583332846563,
+    "overhead_pct": 0,
+    "rss_mib": 936.57421875,
+    "vram_mib": 17.4482421875,
+    "json_bytes": 0
+  },
+  {
+    "mode": "every",
+    "device": "cuda",
+    "seconds": 0.7225181000540033,
+    "step_ms": 12.041968334233388,
+    "overhead_pct": 976.7540220195544,
+    "rss_mib": 1112.99609375,
+    "vram_mib": 17.85888671875,
+    "json_bytes": 151800
+  },
+  {
+    "mode": "tenth",
+    "device": "cuda",
+    "seconds": 0.12532680004369467,
+    "step_ms": 2.0887800007282444,
+    "overhead_pct": 86.77197983524898,
+    "rss_mib": 1113.48046875,
+    "vram_mib": 17.85888671875,
+    "json_bytes": 15183
+  },
+  {
+    "mode": "selected",
+    "device": "cuda",
+    "seconds": 0.343396499985829,
+    "step_ms": 5.723274999763817,
+    "overhead_pct": 411.75681616770936,
+    "rss_mib": 1113.5546875,
+    "vram_mib": 17.4482421875,
+    "json_bytes": 60466
+  }
+]

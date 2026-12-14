@@ -1,0 +1,36 @@
+{
+  "sigmoid": {
+    "events": {
+      "possible vanishing gradient": 15,
+      "gradient imbalance": 3
+    },
+    "missing": 0
+  },
+  "large_init": {
+    "events": {
+      "possible exploding gradient": 6,
+      "non-finite loss": 1
+    },
+    "missing": 0
+  },
+  "large_lr": {
+    "events": {
+      "possible exploding gradient": 4,
+      "non-finite loss": 1
+    },
+    "missing": 0
+  },
+  "frozen": {
+    "events": {},
+    "missing": 6
+  },
+  "nan_loss": {
+    "events": {
+      "non-finite loss": 3,
+      "non-finite gradient": 6,
+      "non-finite parameter": 20,
+      "non-finite activation": 10
+    },
+    "missing": 0
+  }
+}

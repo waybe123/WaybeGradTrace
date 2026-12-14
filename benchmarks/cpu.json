@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "disabled",
+    "device": "cpu",
+    "seconds": 0.03667810000479221,
+    "step_ms": 0.6113016667465369,
+    "overhead_pct": 0,
+    "rss_mib": 555.0,
+    "vram_mib": null,
+    "json_bytes": 0
+  },
+  {
+    "mode": "every",
+    "device": "cpu",
+    "seconds": 0.30723180004861206,
+    "step_ms": 5.120530000810201,
+    "overhead_pct": 737.6437165732968,
+    "rss_mib": 558.3125,
+    "vram_mib": null,
+    "json_bytes": 151963
+  },
+  {
+    "mode": "tenth",
+    "device": "cpu",
+    "seconds": 0.0847339000320062,
+    "step_ms": 1.4122316672001034,
+    "overhead_pct": 131.02041823577343,
+    "rss_mib": 558.31640625,
+    "vram_mib": null,
+    "json_bytes": 15189
+  },
+  {
+    "mode": "selected",
+    "device": "cpu",
+    "seconds": 0.11234570003580302,
+    "step_ms": 1.8724283339300503,
+    "overhead_pct": 206.30185320702103,
+    "rss_mib": 557.7578125,
+    "vram_mib": null,
+    "json_bytes": 60494
+  }
+]
